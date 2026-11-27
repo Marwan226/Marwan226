@@ -68,7 +68,7 @@ In addition to the four GBG scenarios above, I have worked on **15+ AWS hands-on
 
 ### 5. Linux Disaster Recovery
 
-- **Linux Disaster Recovery with Nginx** — Designing a Linux-only DR environment with Nginx, using AWS-hosted primary and recovery environments in separate Regions, and planning Route 53 failover/failback for application continuity. The design also considers the application backend and private connectivity requirements.
+- **[AWS Elastic Disaster Recovery](https://github.com/Marwan226/AWS-Elastic-Disaster-Recovery)** — Continuous replication, cross-region failover and failback with AWS DRS for a Node.js and PostgreSQL app, without losing data written during the outage.
 
 ### 6. Additional AWS Application & Operations Labs
 

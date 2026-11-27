@@ -154,7 +154,6 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
 
 ## Training & Professional Development
 
-- **Multi-Cloud Engineer Trainee — GBG** | October 2026 – Present
 - **Cloud Training — National Telecommunications Institute (NTI)** | January 2026 – April 2026
  120 training hours, 25+ AWS Academy modules, and 20+ hands-on labs.
 - **Linux Administration Training — National Telecommunications Institute (NTI)** | June 2026 – August 2026

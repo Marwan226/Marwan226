@@ -59,7 +59,7 @@ In addition to the four GBG scenarios above, I have worked on **15+ AWS hands-on
 
 - **[Hub-and-Spoke Architecture with Centralized AWS Network Firewall](https://github.com/Marwan226/Hub-And-Spoke)** — Designing a hub-and-spoke environment with Transit Gateway, VPC attachments, firewall subnets, route tables, and centralized traffic inspection. This project remains under validation: I do not consider it complete until every required ingress, egress, and inter-VPC route is verified to traverse the Network Firewall.
 
-- **AWS Client VPN** — Configuring a Client VPN endpoint, certificate-based authentication, client CIDR, subnet association, authorization rules, split tunneling, and connection logging.
+- **[AWS Client VPN](https://github.com/Marwan226/AWS-Client-VPN)** — Configuring a Client VPN endpoint, certificate-based authentication, client CIDR, subnet association, authorization rules, split tunneling, and connection logging.
 
 ### 4. Database Migration & Data Transfer
 

@@ -64,7 +64,7 @@ In addition to the four GBG scenarios above, I have worked on **15+ AWS hands-on
 ### 4. Database Migration & Data Transfer
 
 - **[AWS DMS Cross-Region Migration](https://github.com/Marwan226/AWS-DMS-Cross-Region-Migration)** — Migrating a MySQL database between EC2 environments in different AWS Regions, configuring binary logging for Change Data Capture (CDC), setting up DMS endpoints and replication, validating data, and planning cutover.
-- **AWS DataSync: EFS to S3 Across Regions** — Building the source environment on AWS in a separate Region (including EC2 and EFS), then transferring files to an S3 destination using DataSync locations and tasks.
+- **[AWS DataSync](https://github.com/Marwan226/AWS-DataSync)** — Building the source environment on AWS in a separate Region (including EC2 and EFS), then transferring files to an S3 destination using DataSync locations and tasks.
 
 ### 5. Linux Disaster Recovery
 

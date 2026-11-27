@@ -3,8 +3,11 @@
 </p>
 
 <p align="center">
-  Cairo, Egypt · <a href="https://www.linkedin.com/in/marwannhassan">LinkedIn</a> · <a href="mailto:marwanhassanabdo22@gmail.com">Email</a> · <a href="https://github.com/Marwan226">GitHub</a>
+  <a href="https://linkedin.com/in/marwannhassan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:marwanhassanabdo22@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/Marwan226"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
+<p align="center"><b>Cairo, Egypt</b></p>
 
 ---
 
@@ -91,7 +94,6 @@ Each of these repositories includes an architecture diagram, step-by-step implem
   </tr>
 </table>
 
-> **Validation note:** the Hub-and-Spoke project remains under validation — I do not consider it complete until every required ingress, egress, and inter-VPC route is verified to traverse the Network Firewall.
 
 ## Additional AWS Projects & Labs
 
@@ -109,9 +111,6 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
 - **Amazon EFS Regional File System** — Creating an encrypted Regional EFS file system, configuring mount targets across Availability Zones, and securing NFS access with security groups.
 - **Amazon S3 File Gateway** — Configuring an AWS Storage Gateway file share backed by S3 and accessing the file share from an EC2 Linux instance.
 
-### Linux Disaster Recovery Design
-
-- **Linux Disaster Recovery with Nginx** — Designing a Linux-only DR environment with Nginx, using AWS-hosted primary and recovery environments in separate Regions, and planning Route 53 failover/failback for application continuity. The design also considers the application backend and private connectivity requirements.
 
 ### Application & Operations Labs
 
@@ -119,7 +118,6 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
 - **AWS Systems Manager** — Managing Linux EC2 instances with Session Manager and Run Command without relying on SSH access.
 - **AWS Amplify** — Connecting a GitHub repository to a static website deployment and validating automatic redeployment after source changes.
 
-> **Project documentation note:** The featured repositories above carry full documentation: architecture diagrams, implementation steps, security notes, validation evidence, and cleanup instructions. The labs in this section are being prepared as dedicated repositories on the same standard. Any architecture still being tested is identified as in progress rather than marked complete.
 
 ## DevOps & Application Projects
 

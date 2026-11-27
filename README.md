@@ -146,11 +146,9 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
 ## Certifications
 
 - **AWS Certified Solutions Architect – Associate (SAA-C03)**
-- **AWS Certified Cloud Practitioner**
-- AWS Academy Cloud Architecting
-- AWS Academy Cloud Foundations
-- Red Hat System Administration I (RH124) — Red Hat Academy
-- Red Hat System Administration II (RH134) — Red Hat Academy
+- **AWS Certified Cloud Practitioner – Foundation (CLF-C02)**
+- **Red Hat System Administration I (RH124) — Red Hat Academy**
+- **Red Hat System Administration II (RH134) — Red Hat Academy**
 
 ## Training & Professional Development
 

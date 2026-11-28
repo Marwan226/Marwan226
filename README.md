@@ -121,13 +121,13 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
 
 ## DevOps & Application Projects
 
-- **[DEPI DevOps Project](https://github.com/Marwan226/DEPI-Project)** — E-commerce application project with DevOps work covering Docker, Kubernetes, Ansible, Terraform, Jenkins CI/CD, and Prometheus/Grafana planning and implementation artifacts.
+- **[Kubernetes E-Commerce Platform](https://github.com/Marwan226/DEPI-Project)** — Flask e-commerce app on a kubeadm cluster on AWS EC2, provisioned with Ansible, with Prometheus alerting to Slack and Grafana.
 - **[Java CI/CD with Jenkins, Docker & Kubernetes](https://github.com/Marwan226/simple-java-app-dolfined)** — Maven-based Java application with Docker image building, Jenkins pipeline stages, Docker Hub publishing, and Kubernetes deployment manifests for Amazon EKS.
-- **[SpareCar Application](https://github.com/Marwan226/Spare-car)** — Full-stack spare-parts e-commerce application with a React/TypeScript frontend and Node.js/Express backend using MongoDB/Mongoose. The repository also contains infrastructure work folders for Ansible, Kubernetes, and Terraform.
+- **[SpareCar](https://github.com/Marwan226/Spare-car)** — Car parts store (React, Node.js, MongoDB) with Terraform-built AWS infrastructure running a self-managed kubeadm Kubernetes cluster.
 
 ## Automation Project
 
-- **[UiPath RPA Travel Automation](https://github.com/Marwan226/uipath_rpa)** — Travel invoice processing automation using Dispatcher and Performer workflows, REFramework, UiPath Queues, and validation rules.
+- **[UiPath RPA Travel Automation](https://github.com/Marwan226/uipath_rpa)** — Supplier travel request emails turned into purchase requisitions: a Dispatcher validates and queues the work, and a REFramework Performer fills the procurement portal, matches the invoice PDF and saves the PR.
 
 ## Technical Skills
 
@@ -176,3 +176,4 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
 ---
 
 <p align="center"><b>Build. Automate. Secure. Learn continuously.</b></p>
+

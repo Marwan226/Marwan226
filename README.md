@@ -140,7 +140,6 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
   </tr>
 </table>
 
-- **[Java CI/CD with Jenkins, Docker & Kubernetes](https://github.com/Marwan226/simple-java-app-dolfined)** — Maven-based Java application with Docker image building, Jenkins pipeline stages, Docker Hub publishing, and Kubernetes deployment manifests for Amazon EKS.
 
 ## Automation Project
 

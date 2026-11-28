@@ -121,13 +121,40 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
 
 ## DevOps & Application Projects
 
-- **[Kubernetes E-Commerce Platform](https://github.com/Marwan226/DEPI-Project)** — Flask e-commerce app on a kubeadm cluster on AWS EC2, provisioned with Ansible, with Prometheus alerting to Slack and Grafana.
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Marwan226/DEPI-Project">
+        <img src="https://raw.githubusercontent.com/Marwan226/DEPI-Project/main/images/banner.png" alt="Kubernetes E-Commerce Platform" width="100%">
+      </a>
+      <b><a href="https://github.com/Marwan226/DEPI-Project">Kubernetes E-Commerce Platform</a></b><br>
+      Flask e-commerce app on a kubeadm cluster on AWS EC2, provisioned with Ansible, with Prometheus alerting to Slack and Grafana.
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Marwan226/Spare-car">
+        <img src="https://raw.githubusercontent.com/Marwan226/Spare-car/main/images/banner.png" alt="SpareCar" width="100%">
+      </a>
+      <b><a href="https://github.com/Marwan226/Spare-car">SpareCar</a></b><br>
+      Car parts store (React, Node.js, MongoDB) with Terraform-built AWS infrastructure running a self-managed kubeadm Kubernetes cluster.
+    </td>
+  </tr>
+</table>
+
 - **[Java CI/CD with Jenkins, Docker & Kubernetes](https://github.com/Marwan226/simple-java-app-dolfined)** — Maven-based Java application with Docker image building, Jenkins pipeline stages, Docker Hub publishing, and Kubernetes deployment manifests for Amazon EKS.
-- **[SpareCar](https://github.com/Marwan226/Spare-car)** — Car parts store (React, Node.js, MongoDB) with Terraform-built AWS infrastructure running a self-managed kubeadm Kubernetes cluster.
 
 ## Automation Project
 
-- **[UiPath RPA Travel Automation](https://github.com/Marwan226/uipath_rpa)** — Supplier travel request emails turned into purchase requisitions: a Dispatcher validates and queues the work, and a REFramework Performer fills the procurement portal, matches the invoice PDF and saves the PR.
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Marwan226/uipath_rpa">
+        <img src="https://raw.githubusercontent.com/Marwan226/uipath_rpa/main/images/banner.png" alt="UiPath RPA Travel Automation" width="100%">
+      </a>
+      <b><a href="https://github.com/Marwan226/uipath_rpa">UiPath RPA Travel Automation</a></b><br>
+      Supplier travel request emails turned into purchase requisitions: a Dispatcher validates and queues the work, and a REFramework Performer fills the procurement portal, matches the invoice PDF and saves the PR.
+    </td>
+  </tr>
+</table>
 
 ## Technical Skills
 
@@ -176,4 +203,5 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
 ---
 
 <p align="center"><b>Build. Automate. Secure. Learn continuously.</b></p>
+
 

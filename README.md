@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/marwannhassan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:marwanhassanabdo22@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/Marwan226"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/MarwannHassan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 <p align="center"><b>Cairo, Egypt</b></p>
 
@@ -46,49 +46,49 @@ Each of these repositories includes an architecture diagram, step-by-step implem
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/Marwan226/Hub-And-Spoke">
-        <img src="https://raw.githubusercontent.com/Marwan226/Hub-And-Spoke/main/images/banner.png" alt="Hub and Spoke with AWS Network Firewall" width="100%">
+      <a href="https://github.com/MarwannHassan/Hub-And-Spoke">
+        <img src="https://raw.githubusercontent.com/MarwannHassan/Hub-And-Spoke/main/images/banner.png" alt="Hub and Spoke with AWS Network Firewall" width="100%">
       </a>
-      <b><a href="https://github.com/Marwan226/Hub-And-Spoke">Hub-and-Spoke with Centralized Network Firewall</a></b><br>
+      <b><a href="https://github.com/MarwannHassan/Hub-And-Spoke">Hub-and-Spoke with Centralized Network Firewall</a></b><br>
       Transit Gateway hub-and-spoke with centralized ingress, egress and inter-VPC traffic inspection through AWS Network Firewall.
     </td>
     <td width="50%">
-      <a href="https://github.com/Marwan226/AWS-Client-VPN">
-        <img src="https://raw.githubusercontent.com/Marwan226/AWS-Client-VPN/main/images/banner.png" alt="AWS Client VPN" width="100%">
+      <a href="https://github.com/MarwannHassan/AWS-Client-VPN">
+        <img src="https://raw.githubusercontent.com/MarwannHassan/AWS-Client-VPN/main/images/banner.png" alt="AWS Client VPN" width="100%">
       </a>
-      <b><a href="https://github.com/Marwan226/AWS-Client-VPN">AWS Client VPN with Mutual TLS</a></b><br>
+      <b><a href="https://github.com/MarwannHassan/AWS-Client-VPN">AWS Client VPN with Mutual TLS</a></b><br>
       Certificate-based Client VPN endpoint: easy-rsa PKI, ACM certificates, authorization rules and private VPC access for a Windows client.
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/Marwan226/AWS-Backup-Restore">
-        <img src="https://raw.githubusercontent.com/Marwan226/AWS-Backup-Restore/main/images/banner.png" alt="AWS Backup and Restore" width="100%">
+      <a href="https://github.com/MarwannHassan/AWS-Backup-Restore">
+        <img src="https://raw.githubusercontent.com/MarwannHassan/AWS-Backup-Restore/main/images/banner.png" alt="AWS Backup and Restore" width="100%">
       </a>
-      <b><a href="https://github.com/Marwan226/AWS-Backup-Restore">AWS Backup & Restore</a></b><br>
+      <b><a href="https://github.com/MarwannHassan/AWS-Backup-Restore">AWS Backup & Restore</a></b><br>
       Backup vaults and plans for EC2, EBS, EFS and S3, with restore validation into new resources and real screenshots.
     </td>
     <td width="50%">
-      <a href="https://github.com/Marwan226/AWS-DataSync">
-        <img src="https://raw.githubusercontent.com/Marwan226/AWS-DataSync/main/images/banner.png" alt="AWS DataSync EFS to S3" width="100%">
+      <a href="https://github.com/MarwannHassan/AWS-DataSync">
+        <img src="https://raw.githubusercontent.com/MarwannHassan/AWS-DataSync/main/images/banner.png" alt="AWS DataSync EFS to S3" width="100%">
       </a>
-      <b><a href="https://github.com/Marwan226/AWS-DataSync">AWS DataSync: Amazon EFS to Amazon S3</a></b><br>
+      <b><a href="https://github.com/MarwannHassan/AWS-DataSync">AWS DataSync: Amazon EFS to Amazon S3</a></b><br>
       A shared EFS file system copied into S3 with AWS DataSync over NFS, with verification and incremental transfer runs.
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/Marwan226/AWS-DMS-Cross-Region-Migration">
-        <img src="https://raw.githubusercontent.com/Marwan226/AWS-DMS-Cross-Region-Migration/main/images/banner.png" alt="AWS DMS Cross-Region Migration" width="100%">
+      <a href="https://github.com/MarwannHassan/AWS-DMS-Cross-Region-Migration">
+        <img src="https://raw.githubusercontent.com/MarwannHassan/AWS-DMS-Cross-Region-Migration/main/images/banner.png" alt="AWS DMS Cross-Region Migration" width="100%">
       </a>
-      <b><a href="https://github.com/Marwan226/AWS-DMS-Cross-Region-Migration">Cross-Region MySQL Migration with AWS DMS</a></b><br>
+      <b><a href="https://github.com/MarwannHassan/AWS-DMS-Cross-Region-Migration">Cross-Region MySQL Migration with AWS DMS</a></b><br>
       Full Load + CDC replication between EC2-hosted MySQL servers in two Regions, with VPC peering, data validation and a rehearsed cutover.
     </td>
     <td width="50%">
-      <a href="https://github.com/Marwan226/AWS-Elastic-Disaster-Recovery">
-        <img src="https://raw.githubusercontent.com/Marwan226/AWS-Elastic-Disaster-Recovery/main/images/banner.png" alt="AWS Elastic Disaster Recovery" width="100%">
+      <a href="https://github.com/MarwannHassan/AWS-Elastic-Disaster-Recovery">
+        <img src="https://raw.githubusercontent.com/MarwannHassan/AWS-Elastic-Disaster-Recovery/main/images/banner.png" alt="AWS Elastic Disaster Recovery" width="100%">
       </a>
-      <b><a href="https://github.com/Marwan226/AWS-Elastic-Disaster-Recovery">AWS Elastic Disaster Recovery</a></b><br>
+      <b><a href="https://github.com/MarwannHassan/AWS-Elastic-Disaster-Recovery">AWS Elastic Disaster Recovery</a></b><br>
       Cross-region DR for an EC2-hosted app: continuous replication, failover, reverse replication and failback.
     </td>
   </tr>
@@ -124,17 +124,17 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/Marwan226/DEPI-Project">
-        <img src="https://raw.githubusercontent.com/Marwan226/DEPI-Project/main/images/banner.png" alt="Kubernetes E-Commerce Platform" width="100%">
+      <a href="https://github.com/MarwannHassan/DEPI-Project">
+        <img src="https://raw.githubusercontent.com/MarwannHassan/DEPI-Project/main/images/banner.png" alt="Kubernetes E-Commerce Platform" width="100%">
       </a>
-      <b><a href="https://github.com/Marwan226/DEPI-Project">Kubernetes E-Commerce Platform</a></b><br>
+      <b><a href="https://github.com/MarwannHassan/DEPI-Project">Kubernetes E-Commerce Platform</a></b><br>
       Flask e-commerce app on a kubeadm cluster on AWS EC2, provisioned with Ansible, with Prometheus alerting to Slack and Grafana.
     </td>
     <td width="50%">
-      <a href="https://github.com/Marwan226/Spare-car">
-        <img src="https://raw.githubusercontent.com/Marwan226/Spare-car/main/images/banner.png" alt="SpareCar" width="100%">
+      <a href="https://github.com/MarwannHassan/Spare-car">
+        <img src="https://raw.githubusercontent.com/MarwannHassan/Spare-car/main/images/banner.png" alt="SpareCar" width="100%">
       </a>
-      <b><a href="https://github.com/Marwan226/Spare-car">SpareCar</a></b><br>
+      <b><a href="https://github.com/MarwannHassan/Spare-car">SpareCar</a></b><br>
       Car parts store (React, Node.js, MongoDB) with Terraform-built AWS infrastructure running a self-managed kubeadm Kubernetes cluster.
     </td>
   </tr>
@@ -146,10 +146,10 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/Marwan226/uipath_rpa">
-        <img src="https://raw.githubusercontent.com/Marwan226/uipath_rpa/main/images/banner.png" alt="UiPath RPA Travel Automation" width="100%">
+      <a href="https://github.com/MarwannHassan/uipath_rpa">
+        <img src="https://raw.githubusercontent.com/MarwannHassan/uipath_rpa/main/images/banner.png" alt="UiPath RPA Travel Automation" width="100%">
       </a>
-      <b><a href="https://github.com/Marwan226/uipath_rpa">UiPath RPA Travel Automation</a></b><br>
+      <b><a href="https://github.com/MarwannHassan/uipath_rpa">UiPath RPA Travel Automation</a></b><br>
       Supplier travel request emails turned into purchase requisitions: a Dispatcher validates and queues the work, and a REFramework Performer fills the procurement portal, matches the invoice PDF and saves the PR.
     </td>
   </tr>
@@ -202,5 +202,6 @@ In addition to the featured repositories above, I have worked on **15+ AWS hands
 ---
 
 <p align="center"><b>Build. Automate. Secure. Learn continuously.</b></p>
+
 
 
